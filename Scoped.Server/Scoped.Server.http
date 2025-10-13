@@ -1,0 +1,6 @@
+@Scoped.Server_HostAddress = http://localhost:5111
+
+GET {{Scoped.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

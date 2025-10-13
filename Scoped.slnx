@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Scoped.Core/Scoped.Core.csproj" />
+  <Project Path="Scoped.Protocol/Scoped.Protocol.csproj" />
+  <Project Path="Scoped.Server/Scoped.Server.csproj" />
+</Solution>
